@@ -8,7 +8,7 @@ if (age >= 18) {
 }
 
 if(confirm("Do you want to check again")){
-    alert("Reload your page");
+    location.reload()
 }
 else{
     alert("goodbye");
